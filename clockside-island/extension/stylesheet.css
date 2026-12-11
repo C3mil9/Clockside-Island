@@ -1,0 +1,132 @@
+/* The compact face shares one outline with its independent play button. */
+.clockside-island {
+    background-color: #192127;
+    border: 1px solid #435459;
+    border-radius: 99px;
+    color: #f2f6f6;
+    margin-right: 5px;
+}
+
+#panel .clockside-summary {
+    -minimum-hpadding: 4px;
+    -natural-hpadding: 8px;
+    border-radius: 99px;
+    color: #f2f6f6;
+    padding: 0 6px;
+}
+
+#panel .clockside-summary:hover,
+#panel .clockside-summary:focus,
+#panel .clockside-summary:active,
+.clockside-quick:hover,
+.clockside-quick:focus {
+    background-color: #35464b;
+}
+
+.clockside-face {
+    padding: 1px 0;
+    spacing: 6px;
+}
+
+.clockside-glyph {
+    color: #8be0c0;
+    icon-size: 14px;
+}
+
+/* St negotiates width in logical pixels. Pango ellipsizes the actual text. */
+.clockside-headline {
+    font-size: 0.9em;
+    font-weight: bold;
+    max-width: 11em;
+}
+
+.clockside-quick {
+    border-radius: 99px;
+    color: #8be0c0;
+    padding: 2px 7px;
+}
+
+.clockside-quick .clockside-control-icon {
+    icon-size: 13px;
+}
+
+.clockside-notifying {
+    background-color: #302a23;
+    border-color: #6f593e;
+}
+
+.clockside-notifying .clockside-glyph {
+    color: #ffcf8b;
+}
+
+/* Let the Shell theme supply the menu surface and its body text color. */
+.clockside-details {
+    spacing: 2px;
+}
+
+.clockside-record {
+    background-color: #223d38;
+    border-radius: 24px;
+    color: #8be0c0;
+    icon-size: 26px;
+    margin-right: 4px;
+    padding: 8px;
+}
+
+.clockside-source {
+    font-size: 0.82em;
+    font-weight: bold;
+    max-width: 18em;
+}
+
+.clockside-title {
+    font-size: 1.15em;
+    font-weight: bold;
+    max-width: 17em;
+}
+
+.clockside-artist,
+.clockside-notice-title {
+    max-width: 20em;
+}
+
+.clockside-notice-icon {
+    color: #be883e;
+    icon-size: 16px;
+}
+
+.clockside-controls {
+    spacing: 8px;
+}
+
+.clockside-control {
+    background-color: #2b383e;
+    border-radius: 12px;
+    color: #f1f5f6;
+    padding: 9px 13px;
+}
+
+.clockside-control:focus,
+.clockside-control:hover {
+    background-color: #445a60;
+}
+
+.clockside-primary {
+    background-color: #8be0c0;
+    color: #102d24;
+}
+
+.clockside-primary:focus,
+.clockside-primary:hover {
+    background-color: #b1f4d8;
+}
+
+.clockside-control:insensitive,
+.clockside-quick:insensitive {
+    background-color: transparent;
+    color: #819393;
+}
+
+.clockside-control-icon {
+    icon-size: 17px;
+}
